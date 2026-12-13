@@ -6,21 +6,21 @@ I build research software, math tools for students, and interactive worlds. I st
 
 ## Research tools
 
-### Patient Voices
+### Extracting Clinician-Reviewable Patient Experience Themes from Nine Online Health Communities with Locally Hosted Language Models
 
-**[Source and setup](https://github.com/123123123123Sitar/patient-voices) · [Report an issue](https://github.com/123123123123Sitar/patient-voices/issues) · MIT**
+**[Manuscript](https://github.com/123123123123Sitar/patient-voices/blob/main/submission/amia-oral.pdf) · [Source and setup](https://github.com/123123123123Sitar/patient-voices) · [Report an issue](https://github.com/123123123123Sitar/patient-voices/issues) · MIT**
 
-Patient Voices helps researchers find recurring experiences in public patient discussions without treating a language model's answers as evidence on their own. The research repository documents work across nine conditions, covering 7.3 million posts and comments. The code and aggregate examples are public; the raw discussions are not part of the release.
+This project helps researchers find recurring experiences in public patient discussions without treating a language model's answers as evidence on their own. The research repository documents work across nine conditions, covering 7.3 million posts and comments. The code and aggregate examples are public; the raw discussions are not part of the release.
 
 - **From discussion to finding.** The pipeline can sample discussions over time, group recurring themes by similarity, or look for observations that merit a closer read. The main analysis runs locally through Ollama.
 - **A check a person can repeat.** Code checks whether each quoted passage appears verbatim in its source before it can support a finding. A separate review app lets people evaluate results without seeing the model's judgment. Collaborators have reused the infrastructure in companion research.
 - **Start with the outputs.** Look through the aggregate examples and pipeline diagram before setting up local models. Reports about setup errors, misleading summaries, or small synthetic test cases are useful. Please don't attach original patient posts or identifying information to public issues.
 
-### RetinaProgress
+### GIFT: Glaucoma Imaging of Future Trajectories
 
-**[Source and quick checks](https://github.com/123123123123Sitar/glaucoma-future-diffusion) · [Evaluation protocol](https://github.com/123123123123Sitar/glaucoma-future-diffusion/blob/main/docs/progression_3y_protocol.md) · MIT**
+**[Manuscript](https://github.com/123123123123Sitar/glaucoma-future-diffusion/blob/main/docs/amia_hssp_extended_abstract.pdf) · [Source and quick checks](https://github.com/123123123123Sitar/glaucoma-future-diffusion) · [Evaluation protocol](https://github.com/123123123123Sitar/glaucoma-future-diffusion/blob/main/docs/progression_3y_protocol.md) · MIT**
 
-RetinaProgress asks how much a series of retinal photographs can tell us about what changes next. It handles images taken at irregular intervals and lets a researcher request a forecast at a particular horizon. The repository also documents a separate roughly three-year visual-field progression experiment. This is a research prototype, not a diagnostic or clinical tool.
+GIFT asks how much a series of retinal photographs can tell us about what changes next. It handles images taken at irregular intervals and lets a researcher request a forecast at a particular horizon. The repository also documents a separate roughly three-year visual-field progression experiment. This is a research prototype, not a diagnostic or clinical tool.
 
 - **Keep the experiment honest.** The data adapters normalize image metadata, then split by patient so that visits from the same person don't cross from training into evaluation. Tests cover missing fields, sequence timing, and label leakage.
 - **A forecast and a generated scenario are different.** Forecasts use only information available at the earlier visits. A separate synthesis mode explores hypothetical conditions; its output isn't a prediction. The risk pipeline can withhold a score when it lacks the appropriate checkpoint.
@@ -62,9 +62,11 @@ I started the Design Tech Math Tournament to give students a place to tackle int
 - **Try a past round.** The archive is a better starting point than the source if you're here for the math. Start with a round you're curious about, then compare your approach with the published materials where available.
 - **Help improve it.** A broken archive link, a schedule that's hard to read on a phone, or an unclear explanation is worth reporting. For contest problems, suggest a problem or alternate solution through the club's contact channels; please don't put student or registration information in a public issue.
 
-### Erdős Problem #730
+### Almost Twins: Giant Numbers That Share Their Primes
 
-**[Research workspace](https://github.com/123123123123Sitar/erdos-730) · [Original problem](https://www.erdosproblems.com/730) · [Verification script](https://github.com/123123123123Sitar/erdos-730/blob/main/src/verify_examples.py)**
+*An informal paper, with proofs, on Erdős problem #730*
+
+**[Paper](https://github.com/123123123123Sitar/erdos-730/blob/main/reports/paper.tex) · [Research workspace](https://github.com/123123123123Sitar/erdos-730) · [Original problem](https://www.erdosproblems.com/730) · [Verification script](https://github.com/123123123123Sitar/erdos-730/blob/main/src/verify_examples.py)**
 
 Can two different central binomial coefficients have exactly the same prime divisors, and does it happen infinitely often? The repository explores this by looking closely at consecutive pairs. The distinction is important: matching prime sets doesn't mean the numbers are equal or even that those primes occur with the same exponents.
 
