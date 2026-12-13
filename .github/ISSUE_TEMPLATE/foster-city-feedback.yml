@@ -1,0 +1,32 @@
+name: Foster City Walk feedback
+description: Suggest a map correction, propose an original detail, or report a playtest issue.
+title: "[Foster City Walk] "
+body:
+  - type: markdown
+    attributes:
+      value: "This issue is public. Please use a public landmark, intersection, or in-game location. Don't post private addresses, interior photos or floor plans, personal information, or assets you don't have permission to share."
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of contribution is this?
+      options:
+        - Map or landmark correction
+        - Original prop or fictional interior idea
+        - Movement, collision, or performance issue
+        - Other feedback
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Where in the game?
+      placeholder: "Example: the public path beneath the bridge near the kayak racks"
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What did you notice, and what should change?
+      description: "For a bug, include how to reproduce it. A game screenshot or a link to an appropriate public reference is optional."
+    validations:
+      required: true
